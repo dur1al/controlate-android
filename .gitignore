@@ -1,0 +1,45 @@
+# IDE
+*.iml
+.idea/
+*.ipr
+*.iws
+
+# Gradle & Build
+.gradle/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+
+# Artefactos de release generados por Android Studio (APK/AAB firmados, perfiles, metadata)
+app/release/
+
+# Local configuration & SDK
+local.properties
+
+# Secrets, signing & environment
+.env
+.env.*
+*.jks
+*.keystore
+*.p12
+*.pem
+*.pk8
+*.key
+keystore.properties
+credentials.json
+google-services.json
+
+# Local AI agent instructions
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp

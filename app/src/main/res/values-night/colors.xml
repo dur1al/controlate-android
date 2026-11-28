@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Night Mode (Purple/Black) - Punto 2.5 -->
+    <color name="primary">#D0BCFF</color>
+
+
+    <color name="background">#1C1B1F</color>
+    <color name="surface">#1C1B1F</color>
+
+    <color name="warning_orange">#FFB74D</color>
+    <color name="text_main">#E6E1E5</color>
+    <color name="text_secondary">#CAC4D0</color>
+</resources>

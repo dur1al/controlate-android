@@ -1,0 +1,12 @@
+repository:
+  name: controlate-android
+  description: "Aplicación Android offline-first para control de accesos vehiculares y bicicletero en porterías"
+  private: false
+  topics:
+    - android
+    - kotlin
+    - clean-architecture
+    - mvvm
+    - room-database
+    - offline-first
+    - koin
