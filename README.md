@@ -1,6 +1,7 @@
 # Controlate Android
 
 [![Android CI](https://github.com/dur1al/controlate-android/actions/workflows/android.yml/badge.svg)](https://github.com/dur1al/controlate-android/actions/workflows/android.yml)
+[![Release](https://img.shields.io/github/v/release/dur1al/controlate-android?label=Release&color=3DDC84)](https://github.com/dur1al/controlate-android/releases/latest)
 ![Kotlin](https://img.shields.io/badge/Kotlin-1.9.24-7F52FF?logo=kotlin&logoColor=white)
 ![Min SDK](https://img.shields.io/badge/minSdk-26%20(Android%208.0)-3DDC84?logo=android&logoColor=white)
 ![Architecture](https://img.shields.io/badge/Clean%20Architecture-MVVM-6C63FF)
@@ -9,6 +10,8 @@
 Aplicación Android nativa **offline-first** para el control de accesos vehiculares y bicicleteros en porterías: registro de ingresos y salidas por turno, directorio con autocompletado y reportes PDF.
 
 Diseñada para uso operativo en terreno: flujos cortos, autocompletado desde el directorio, validación inmediata de los datos y funcionamiento completo sin conexión.
+
+> **Descargar APK:** [controlate-v1.0.0.apk](https://github.com/dur1al/controlate-android/releases/download/v1.0.0/controlate-v1.0.0.apk) · [Ver Releases](https://github.com/dur1al/controlate-android/releases/latest)
 
 ---
 
@@ -229,7 +232,7 @@ GitHub Actions ejecuta tests, lint y build en cada push o PR a `main`, valida el
 
 ### Instalar APK (Android 8.0+)
 
-1. Descarga `controlate-v1.0.0.apk` (y opcionalmente `controlate-v1.0.0.apk.sha256`) desde [Releases](https://github.com/dur1al/controlate-android/releases/latest).
+1. Descarga **[controlate-v1.0.0.apk](https://github.com/dur1al/controlate-android/releases/download/v1.0.0/controlate-v1.0.0.apk)** (y opcionalmente [controlate-v1.0.0.apk.sha256](https://github.com/dur1al/controlate-android/releases/download/v1.0.0/controlate-v1.0.0.apk.sha256)) desde [Releases](https://github.com/dur1al/controlate-android/releases/latest).
 2. *(Opcional recomendado)* Verifica la integridad del archivo antes de instalar:
    ```bash
    sha256sum -c controlate-v1.0.0.apk.sha256
