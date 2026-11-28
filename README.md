@@ -274,14 +274,3 @@ app/src/main/java/com/dur1al/controlate/
 ```
 
 ---
-
-## Limitaciones conocidas y roadmap
-
-- **Un dispositivo por punto de control:** no hay sincronización entre equipos ni respaldo remoto (decisión offline-first).
-- **Base sin cifrar en reposo:** protegida por el sandbox de Android; evaluar SQLCipher si el contexto lo exige.
-- **Versiones de dependencias:** Kotlin 1.9 y AndroidX de 2024. Su actualización (Kotlin 2.x, Room 2.7+) queda delegada a Dependabot con PRs separados. Además, `security-crypto` figura como deprecado en las versiones recientes de AndroidX y conviene planificar su reemplazo (Keystore + Tink).
-- **Próximos pasos:** desbloqueo biométrico para el admin, lectura OCR de patentes con ML Kit y migración incremental a Jetpack Compose.
-
----
-
-Proyecto personal de portafolio. Los datos incluidos son ficticios.
